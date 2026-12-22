@@ -123,7 +123,7 @@ dependencies {
     implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlinVersion"
     implementation "androidx.biometric:biometric:1.4.0"
     implementation 'com.ernestoyaquello.dragdropswiperecyclerview:drag-drop-swipe-recyclerview:1.2.0'
-    implementation "androidx.fragment:fragment-ktx:1.9.1"
+    implementation "androidx.fragment:fragment-ktx:1.9.2"
     implementation('com.github.rtiangha.AdblockAndroid:ad-filter:be5ab7946e') {
         exclude group: 'org.jetbrains.anko'
     }
